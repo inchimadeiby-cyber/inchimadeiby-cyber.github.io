@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <title>My Digital Project</title>
+  <link rel="icon" href="favicon.png">
+  <style>
+    body {
+      background-color: #212f45;
+      color: #f2e9e4;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 30px;
+      text-align: center;
+    }
+    h1 {
+      color: #f28482;
+    }
+    img {
+      border-radius: 15px;
+      width: 300px;
+      margin: 15px;
+    }
+    audio {
+      margin: 20px;
+    }
+    a {
+      color: #ffb5a7;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      color: white;
+    }
+    #photos {
+      text-align: center;
+      background-color: #0d1b2a;
+      color: white;
+      padding: 40px 20px;
+      border-radius: 20px;
+    }
+
+    .photo-gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .photo-card {
+      width: 300px;
+      background: #1b263b;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .photo-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .photo-card h3 {
+      margin: 10px 0 5px;
+      color: #f28482;
+    }
+
+    .photo-card p {
+      font-size: 0.9em;
+      padding: 0 10px 15px;
+      color: #e0e1dd;
+    }
+
+    /* 🎨 Estilo para las traducciones */
+    .translation {
+      color: #b8c0cc;
+      font-style: italic;
+      display: block;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎙️ My Digital Project - "Rising from the Roots"</h1>
+  <span class="translation">🎙️ Mi proyecto digital - "Creciendo desde las raíces"</span>
+
+  <p><b>Message:</b> Personal growth through effort, creativity, and perseverance.</p>
+  <span class="translation"><b>Mensaje:</b> Crecimiento personal a través del esfuerzo, la creatividad y la perseverancia.</span>
+
+  <h2>📊 Infographic</h2>
+  <span class="translation">📊 Infografía</span>
+
+  <p>Click here to view my infographic:  
+  <a href="https://www.canva.com/design/DAG3rtxj0kc/uP7z2OC1rjSfbTcl-W_FBA/view?utm_content=DAG3rtxj0kc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=haad00abef9" target="_blank">View Infographic</a></p>
+  <span class="translation">Haz clic aquí para ver mi infografía:  
+  <a href="https://www.canva.com/design/DAG3rtxj0kc/uP7z2OC1rjSfbTcl-W_FBA/view?utm_content=DAG3rtxj0kc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=haad00abef9" target="_blank">Ver infografía</a></span>
+
+  <h2>🎧 Podcast</h2>
+  <span class="translation">🎧 Pódcast</span>
+
+  <audio controls>
+    <source src="AUDIO/risingfromtheroots.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+    <span class="translation">Tu navegador no soporta el elemento de audio.</span>
+  </audio>
+
+  <section id="photos">
+    <h2>📸 My Journey in Photos</h2>
+    <span class="translation">📸 Mi recorrido en fotos</span>
+
+    <p>Every picture tells a part of my story — where I come from, who I am becoming, and where I dream to go.</p>
+    <span class="translation">
+      Cada fotografía cuenta una parte de mi historia: de dónde vengo, en quién me estoy convirtiendo y hacia dónde sueño llegar.
+    </span>
+
+    <div class="photo-gallery">
+      <div class="photo-card">
+        <img src="FOTOS/ESTUDIANDO.jpeg" alt="Studying hard">
+        <h3>📖 My Beginnings</h3>
+        <span class="translation">📖 Mis comienzos</span>
+        <p>From long study nights to early mornings, this stage reminds me that every small effort counts.</p>
+        <span class="translation">
+          Desde largas noches de estudio hasta madrugadas, esta etapa me recuerda que cada pequeño esfuerzo cuenta.
+        </span>
+      </div>
+
+      <div class="photo-card">
+        <img src="FOTOS/COMUNIDAD.jpeg" alt="My community">
+        <h3>🤝 My Roots</h3>
+        <span class="translation">🤝 Mis raíces</span>
+        <p>My community and family have always been my greatest support — the reason I keep moving forward.</p>
+        <span class="translation">
+          Mi comunidad y mi familia siempre han sido mi mayor apoyo — la razón por la que sigo adelante.
+        </span>
+      </div>
+
+      <div class="photo-card">
+        <img src="FOTOS/ARTE.jpeg" alt="Creative work">
+        <h3>🎨 My Dreams</h3>
+        <span class="translation">🎨 Mis sueños</span>
+        <p>Through art and creativity, I express who I am and what I want to build for the future.</p>
+        <span class="translation">
+          A través del arte y la creatividad expreso quién soy y lo que quiero construir para el futuro.
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <p><a href="index.html">← Back to Home</a></p>
+  <span class="translation">← Volver al inicio</span>
+</body>
+</html>
